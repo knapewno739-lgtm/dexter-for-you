@@ -1,8 +1,8 @@
 <div align="center">
 
-# Dexter for you
+<img src="docs/baner.png" alt="Dexter for you - zdjęcia, muzyka i narzędzia dla Windows 10 i 11" width="100%">
 
-**Album zdjęć, muzyka i zestaw narzędzi w jednym programie dla Windows 10 i 11**
+**Album zdjęć, muzyka i zestaw narzędzi w jednym programie**
 
 [![Najnowsza wersja](https://img.shields.io/github/v/release/knapewno739-lgtm/dexter-for-you?label=wersja&color=8b6cf6)](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest)
 ![Windows 10 i 11](https://img.shields.io/badge/Windows-10%20%7C%2011-2b7de9)
@@ -34,7 +34,7 @@
 
 ## Aktualizacje
 
-W programie: **Ustawienia → Aktualizacje → Sprawdź teraz**. Plik jest sprawdzany sumą kontrolną przed instalacją, a poprzednia wersja zostaje jako zapas.
+Od wersji 7.7.0 program sam sprawdza, czy jest nowsza wersja (przy starcie i co kilka godzin), i pokazuje instalator. Można to wyłączyć w **Ustawienia → Aktualizacje**, gdzie jest też przycisk **Sprawdź teraz**. Plik jest sprawdzany sumą kontrolną przed instalacją, a poprzednia wersja zostaje jako zapas.
 
 Od wersji 7.6.0 aktualizacja ma własne okno z opisem zmian, krokami i paskiem postępu:
 
@@ -42,4 +42,4 @@ Od wersji 7.6.0 aktualizacja ma własne okno z opisem zmian, krokami i paskiem p
 
 ## English
 
-A photo album, music player and tools app for Windows 10 and 11, in Polish, English, German and Ukrainian. [Download the latest version](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou.exe), run it and follow the short setup. The program is not code-signed, so Windows SmartScreen may warn you. Updates: **Settings → Updates → Check now**.
+A photo album, music player and tools app for Windows 10 and 11, in Polish, English, German and Ukrainian. [Download the latest version](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou.exe), run it and follow the short setup. The program is not code-signed, so Windows SmartScreen may warn you. From version 7.7.0 the program checks for a newer version by itself and offers to install it; you can switch this off in **Settings → Updates**.
