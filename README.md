@@ -34,7 +34,7 @@
 
 ## Aktualizacje
 
-Od wersji 7.7.0 program sam sprawdza, czy jest nowsza wersja (przy starcie i co kilka godzin), i sama ją instaluje po 15 sekundach (można anulować). Automatyczne sprawdzanie można wyłączyć w **Ustawienia → Aktualizacje**, gdzie jest też przycisk **Sprawdź teraz**. Plik jest sprawdzany sumą kontrolną przed instalacją, a poprzednia wersja zostaje jako zapas.
+Program powiadamia, gdy jest nowsza wersja. Pobierasz ją i instalujesz ręcznie: **Ustawienia → Aktualizacje → Sprawdź teraz → Zainstaluj aktualizację**. Powiadomienia można tam wyłączyć. Plik jest sprawdzany sumą kontrolną przed instalacją, a poprzednia wersja zostaje jako zapas.
 
 Od wersji 7.6.0 aktualizacja ma własne okno z opisem zmian, krokami i paskiem postępu:
 
@@ -42,4 +42,4 @@ Od wersji 7.6.0 aktualizacja ma własne okno z opisem zmian, krokami i paskiem p
 
 ## English
 
-A photo album, music player and tools app for Windows 10 and 11, in Polish, English, German and Ukrainian. [Download the latest version](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe), run it and follow the short setup. The program is not code-signed, so Windows SmartScreen may warn you. From version 7.7.0 the program checks for a newer version by itself (from 7.7.1 it also installs it after 15 seconds unless you cancel); you can switch this off in **Settings → Updates**.
+A photo album, music player and tools app for Windows 10 and 11, in Polish, English, German and Ukrainian. [Download the latest version](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe), run it and follow the short setup. The program is not code-signed, so Windows SmartScreen may warn you. The program tells you when there is a newer version; you download and install it yourself in **Settings → Updates**.
