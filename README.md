@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="center" valign="top"><h3>🌐 Przeglądarka</h3>Wbudowana, z własną stroną startową.</td>
-<td align="center" valign="top"><h3>🤖 Discord</h3>Przygotowanie serwera i wiadomości wysyłane Twoim botem.</td>
+<td align="center" valign="top"><h3>🤖 Discord</h3>Przygotowanie serwera i wiadomości wysyłane Twoim botem. Od 7.15.0 także kanały, role, członkowie i profil bota.</td>
 <td align="center" valign="top"><h3>🎄 Święta</h3>Zimowy wygląd i odliczanie.</td>
 </tr>
 </table>
@@ -71,7 +71,7 @@ Osobna, lekka aplikacja na telefon. Wersja **0.35.1**: ma część funkcji progr
 | 🎧 **Studio dźwięku** | dzwonek z utworu (MP3/AAC), statystyki słuchania, przejścia i tempo, budzik z muzyką, metronom, stroik |
 | 🎮 **Kody do gier** | Xbox, PlayStation i PC, z wyszukiwaniem |
 | 🏆 **Misje i mapy** | misje do odhaczania na 100% i własne znaczniki na obrazie mapy |
-| 🧭 **Mapa i nawigacja** | od 7.13.0: mapa 3D z budynkami, wyszukiwanie, trasy i prowadzenie z głosem, ograniczenia prędkości i fotoradary; korzysta z darmowych serwerów OpenStreetMap, które dostają oglądany obszar, położenie i cel |
+| 🧭 **Mapa i nawigacja** | od 7.13.0: mapa 3D z budynkami, wyszukiwanie, trasy i prowadzenie z głosem, ograniczenia prędkości i fotoradary; korzysta z darmowych serwerów OpenStreetMap, które dostają oglądany obszar, położenie i cel. Od 7.15.0 także przystanki, zapisane miejsca, paliwo i parkingi, zapis trasy do GPX i pogoda z [Open-Meteo.com](https://open-meteo.com), które dostaje przybliżone położenie celu i punktów trasy |
 | 🎲 **Zabawa** | puzzle ze zdjęć, quiz „kiedy to było?”, ulubione kody, lista gier |
 
 </details>
