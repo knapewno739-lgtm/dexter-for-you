@@ -7,8 +7,8 @@
 <a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-dla%20Windows-8b6cf6?style=for-the-badge&logo=windows11&logoColor=white" alt="Pobierz dla Windows" height="46"></a>
 <a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.20.0/DexterForYou-0.20.0.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-na%20Androida-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Pobierz na Androida" height="46"></a>
 
-<a href="https://discord.gg/BJQ62SrsGe"><img src="https://img.shields.io/badge/Discord-do%C5%82%C4%85cz%20do%20serwera-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Serwer Discord aplikacji" height="34"></a>
-<a href="https://www.tiktok.com/@d3xter_v"><img src="https://img.shields.io/badge/TikTok-%40d3xter__v-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok @d3xter_v" height="34"></a>
+<a href="https://discord.gg/BJQ62SrsGe"><img src="docs/przycisk-discord.svg" alt="Serwer Discord aplikacji" height="38"></a>
+<a href="https://www.tiktok.com/@d3xter_v"><img src="docs/przycisk-tiktok.svg" alt="TikTok @d3xter_v" height="38"></a>
 
 [![Najnowsza wersja](https://img.shields.io/github/v/release/knapewno739-lgtm/dexter-for-you?label=wersja&color=8b6cf6)](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest)
 [![Pobrania](https://img.shields.io/github/downloads/knapewno739-lgtm/dexter-for-you/total?label=pobrania&color=2b7de9)](https://github.com/knapewno739-lgtm/dexter-for-you/releases)
@@ -205,12 +205,12 @@ Plik jest sprawdzany sumą kontrolną przed instalacją, a poprzednia wersja zos
 <td width="50%" align="center" valign="top">
 <h3>Discord</h3>
 Serwer aplikacji: nowości, pytania i pomysły.<br><br>
-<a href="https://discord.gg/BJQ62SrsGe"><img src="https://img.shields.io/badge/Do%C5%82%C4%85cz-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Dołącz na Discordzie"></a>
+<a href="https://discord.gg/BJQ62SrsGe"><img src="docs/przycisk-discord.svg" alt="Dołącz na Discordzie"></a>
 </td>
 <td width="50%" align="center" valign="top">
 <h3>TikTok</h3>
 Filmy od autora: <b>@d3xter_v</b><br><br>
-<a href="https://www.tiktok.com/@d3xter_v"><img src="https://img.shields.io/badge/Obserwuj-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="Obserwuj na TikToku"></a>
+<a href="https://www.tiktok.com/@d3xter_v"><img src="docs/przycisk-tiktok.svg" alt="Obserwuj na TikToku"></a>
 </td>
 </tr>
 </table>
