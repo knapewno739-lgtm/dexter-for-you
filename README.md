@@ -5,7 +5,7 @@
 <h3>Album zdjęć, muzyka i zestaw narzędzi w jednym programie</h3>
 
 <a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-dla%20Windows-8b6cf6?style=for-the-badge&logo=windows11&logoColor=white" alt="Pobierz dla Windows" height="46"></a>
-<a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.8.0/DexterForYou-0.8.0.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-na%20Androida-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Pobierz na Androida" height="46"></a>
+<a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.9.0/DexterForYou-0.9.0.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-na%20Androida-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Pobierz na Androida" height="46"></a>
 
 [![Najnowsza wersja](https://img.shields.io/github/v/release/knapewno739-lgtm/dexter-for-you?label=wersja&color=8b6cf6)](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest)
 [![Pobrania](https://img.shields.io/github/downloads/knapewno739-lgtm/dexter-for-you/total?label=pobrania&color=2b7de9)](https://github.com/knapewno739-lgtm/dexter-for-you/releases)
@@ -40,31 +40,31 @@
 
 <div align="center"><img src="docs/android.png" alt="Dexter for you na Androidzie: albumy, zdjęcia po miesiącach, funkcje na szklanych kartach i powitanie Pluton" width="100%"></div>
 
-Osobna, lekka aplikacja na telefon. Wersja **0.8.0**: ma część funkcji programu na Windows.
+Osobna, lekka aplikacja na telefon. Wersja **0.9.0**: ma część funkcji programu na Windows.
 
 | | |
 |---|---|
-| 🖼 **Galeria** | zdjęcia i filmy, albumy, ulubione, oceny, opisy i tagi, wyszukiwarka, pokaz slajdów, udostępnianie, wspomnienia („Rok temu”), kolaże |
-| 🎵 **Muzyka** | utwory z telefonu, playlisty, wyłącznik czasowy, granie w tle, losowo i powtarzanie, duży odtwarzacz z tekstem piosenki |
+| 🖼 **Galeria** | zdjęcia i filmy, albumy, ulubione, oceny, opisy i tagi, wyszukiwarka, pokaz slajdów, udostępnianie, wspomnienia („Rok temu”) z powiadomieniem raz dziennie, kolaże, film MP4 ze zdjęć z Twoją muzyką |
+| 🎵 **Muzyka** | utwory z telefonu, playlisty, wyłącznik czasowy, granie w tle, losowo i powtarzanie, duży odtwarzacz z tekstem piosenki, korektor dźwięku, ulubione utwory, widżet z przyciskami |
 | ⏰ **Przypomnienia** | raz, codziennie, co tydzień lub co miesiąc, z powiadomieniem i odłożeniem o 10 minut; można je edytować |
 | 💰 **Wypłaty i cel** | kalendarz z hasłem (lub odciskiem palca): odliczanie do wypłaty i ile brakuje do celu |
 | 🎮 **Kody do gier** | Xbox, PlayStation i PC, z wyszukiwaniem |
 | 💬 **Dexter IA** | pomocnik wiadomości i czat przez Claude na Twój klucz API (płatne) |
 | 🎄 **Święta** | odliczanie do najbliższej okazji |
-| ✂ **Edycja** | jasność, kontrast, kolory, obracanie, filtry; zapis jako kopia, tapeta, duplikaty |
+| ✂ **Edycja** | przycinanie, rysowanie, tekst i naklejki, jasność, kontrast, kolory, obracanie, filtry; zapis jako kopia, tapeta, duplikaty |
 | 🏆 **Misje i mapy** | misje do odhaczania na 100% i własne znaczniki na obrazie mapy |
-| 🌐 **Sieć** | przeglądarka, urządzenia w Wi-Fi z oznaczaniem konsol, przesyłanie plików telefon–komputer |
+| 🌐 **Sieć** | przeglądarka, urządzenia w Wi-Fi z oznaczaniem konsol, przesyłanie plików telefon–komputer, kopia nowych zdjęć na komputer (ZIP) |
 | 👥 **Znajomi w Wi-Fi** | zaproszenia z kodem i wysyłanie zdjęć między telefonami z Androidem |
 | 🤖 **Bot Discord** | wiadomości bez pingów i nowe kanały, Twoim botem |
 | 🔒 **Prywatność** | blokada aplikacji palcem lub PIN-em, ukryty album z hasłem |
 | 📲 **Widżet i kody QR** | widżety na ekran główny (także ze zdjęciem), tworzenie kodów QR |
-| 🎨 **Wygląd** | nowy układ zdjęć i animacje; ciemny, jasny, świąteczny i z kolorów tapety (Android 12+) |
+| 🎨 **Wygląd** | nowy układ zdjęć i animacje, animowana nazwa u góry; ciemny, jasny, świąteczny i z kolorów tapety (Android 12+) |
 | 🪐 **Silnik Pluton** | szklane karty z miękkim cieniem i animowane powitanie z Plutonem |
 | 👤 **Profil i dane** | status, odznaki świąt, szkic konta Google, kopia danych |
 
-**Instalacja:** pobierz [`DexterForYou-0.8.0.apk`](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.8.0/DexterForYou-0.8.0.apk) na telefon, otwórz plik i pozwól na instalację z tego źródła. Potrzebny Android 8 lub nowszy. 
+**Instalacja:** pobierz [`DexterForYou-0.9.0.apk`](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.9.0/DexterForYou-0.9.0.apk) na telefon, otwórz plik i pozwól na instalację z tego źródła. Potrzebny Android 8 lub nowszy. 
 
-**Aktualizacje:** w aplikacji wejdź w **Więcej → Sprawdź aktualizacje → Zainstaluj**. Aplikacja sama pobierze nową wersję, a Android zapyta o zgodę (za pierwszym razem także o 
+**Aktualizacje:** w aplikacji wejdź w **Więcej → Sprawdź aktualizacje → Zainstaluj**. Aplikacja sama pobierze nową wersję, a Android zapyta o zgodę (za pierwszym razem także o zezwolenie na instalowanie z tej aplikacji).
 
 **Prywatność:** aplikacja niczego nie usuwa ani nie nadpisuje w Twoich zdjęciach i muzyce (edycja zapisuje kopię). Z internetu i sieci korzysta tylko na Twoje polecenie: Pomocnik i czat Dexter IA, przeglądarka, bot Discord, sprawdzanie i pobieranie aktualizacji, szukanie urządzeń i przesyłanie na komputer i z komputera (w domowym Wi-Fi, bez szyfrowania), znajomi w Wi-Fi (szyfrowane, tylko przy otwartym ekranie) oraz szukanie tekstu piosenki na lrclib.net.
 
@@ -112,4 +112,4 @@ A photo album, music player and tools app for Windows 10 and 11, in Polish, Engl
 
 **[Download for Windows](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe)**, run it and follow the short setup. The program is not code-signed, so Windows SmartScreen may warn you. It tells you when there is a newer version; you download and install it yourself in **Settings → Updates**.
 
-**Android (8+):** a companion app with photo albums and editing, a music player, reminders, a savings calendar, game codes and missions, a browser, memories, collages, a photo widget, lyrics, sharing photos with friends on the same Wi-Fi, file transfer to and from a computer, a Discord bot helper and Claude-based chat. [Download the APK](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.8.0/DexterForYou-0.8.0.apk). Its interface is in Polish only.
+**Android (8+):** a companion app with photo albums and editing, a music player with an equalizer and a home screen widget, photo films (MP4), backup of new photos to a computer, reminders, a savings calendar, game codes and missions, a browser, memories, collages, a photo widget, lyrics, sharing photos with friends on the same Wi-Fi, file transfer to and from a computer, a Discord bot helper and Claude-based chat. [Download the APK](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.9.0/DexterForYou-0.9.0.apk). Its interface is in Polish only.
