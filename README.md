@@ -5,7 +5,7 @@
 <h3>Album zdjęć, muzyka i zestaw narzędzi – na komputer i telefon</h3>
 
 <a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-dla%20Windows-8b6cf6?style=for-the-badge&logo=windows11&logoColor=white" alt="Pobierz dla Windows" height="46"></a>
-<a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.25.0/DexterForYou-0.25.0.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-na%20Androida-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Pobierz na Androida" height="46"></a>
+<a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.26.0/DexterForYou-0.26.0.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-na%20Androida-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Pobierz na Androida" height="46"></a>
 
 <a href="https://discord.gg/BJQ62SrsGe"><img src="docs/przycisk-discord.svg" alt="Serwer Discord aplikacji" height="38"></a>
 <a href="https://www.tiktok.com/@d3xter_v"><img src="docs/przycisk-tiktok.svg" alt="TikTok @d3xter_v" height="38"></a>
@@ -45,7 +45,7 @@
 
 <br>
 
-Osobna, lekka aplikacja na telefon. Wersja **0.25.0**: ma część funkcji programu na Windows. Kliknij dział, aby go rozwinąć.
+Osobna, lekka aplikacja na telefon. Wersja **0.26.0**: ma część funkcji programu na Windows. Kliknij dział, aby go rozwinąć.
 
 <details open>
 <summary><b>📸 Zdjęcia i filmy</b></summary>
@@ -175,7 +175,7 @@ aplikacja nie nadpisuje Twoich zdjęć i muzyki (edycja zapisuje kopię) i sama 
 </td>
 <td valign="top">
 
-1. Pobierz [`DexterForYou-0.25.0.apk`](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.25.0/DexterForYou-0.25.0.apk) na telefon
+1. Pobierz [`DexterForYou-0.26.0.apk`](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.26.0/DexterForYou-0.26.0.apk) na telefon
 2. Otwórz plik i pozwól na instalację z tego źródła
 3. Gotowe
 
@@ -242,6 +242,6 @@ A photo album, music player and tools app for Windows 10 and 11, in Polish, Engl
 
 **[Download for Windows](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe)**, run it and follow the short setup. The program is not code-signed, so Windows SmartScreen may warn you. It tells you when there is a newer version; you download and install it yourself in **Settings → Updates**.
 
-**Android (8+):** a companion app with an iOS-style glass bar, a duplicate finder, opt-in notifications, opt-in rule-based auto-replies to message notifications, a loading screen, an animated guided tour, a permissions overview, screen time, screenshot blocking, a home screen showing the weather, air quality and phone information, tools (torch, compass, level, noise meter, speed test), a document scanner, photo clean-up, notes and a shopping list, photo albums and editing, a music player with an equalizer and a home screen widget, photo films (MP4), backup of new photos to a computer, reminders, a savings calendar, game codes and missions, a browser, memories, collages, a photo widget, lyrics, sharing photos with friends on the same Wi-Fi, file transfer to and from a computer, a Discord bot helper Claude-based chat, search across the app, voice notes, a timer and stopwatch, a daily wallpaper, app time limits, a notification when a new version is out, a Loader that fits the effects to the phone, everyday utilities, an organizer, sound and photo workshops, small games, a notes safe with password-protected backups, layout options, and navigation on OpenStreetMap with spoken guidance (in Polish), stops, fuel cost, parked car, nearby places and a windscreen view (no traffic or speed camera data; it sends your position and destination to public OpenStreetMap servers). [Download the APK](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.25.0/DexterForYou-0.25.0.apk). Its interface is in Polish only.
+**Android (8+):** a companion app with an iOS-style glass bar, a duplicate finder, opt-in notifications, opt-in rule-based auto-replies to message notifications, a loading screen, an animated guided tour, a permissions overview, screen time, screenshot blocking, a home screen showing the weather, air quality and phone information, tools (torch, compass, level, noise meter, speed test), a document scanner, photo clean-up, notes and a shopping list, photo albums and editing, a music player with an equalizer and a home screen widget, photo films (MP4), backup of new photos to a computer, reminders, a savings calendar, game codes and missions, a browser, memories, collages, a photo widget, lyrics, sharing photos with friends on the same Wi-Fi, file transfer to and from a computer, a Discord bot helper Claude-based chat, search across the app, voice notes, a timer and stopwatch, a daily wallpaper, app time limits, a notification when a new version is out, a Loader that fits the effects to the phone, everyday utilities, an organizer, sound and photo workshops, small games, a notes safe with password-protected backups, layout options, and navigation on OpenStreetMap with spoken guidance (in Polish), stops, fuel cost, parked car, nearby places and a windscreen view (no traffic or speed camera data; it sends your position and destination to public OpenStreetMap servers). [Download the APK](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.26.0/DexterForYou-0.26.0.apk). Its interface is in Polish only.
 
 **Community:** [Discord](https://discord.gg/BJQ62SrsGe) · [TikTok](https://www.tiktok.com/@d3xter_v)
