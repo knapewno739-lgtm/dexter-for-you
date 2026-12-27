@@ -5,7 +5,7 @@
 <h3>Album zdjęć, muzyka i zestaw narzędzi w jednym programie</h3>
 
 <a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-dla%20Windows-8b6cf6?style=for-the-badge&logo=windows11&logoColor=white" alt="Pobierz dla Windows" height="46"></a>
-<a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.12.1/DexterForYou-0.12.1.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-na%20Androida-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Pobierz na Androida" height="46"></a>
+<a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.13.0/DexterForYou-0.13.0.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-na%20Androida-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Pobierz na Androida" height="46"></a>
 
 [![Najnowsza wersja](https://img.shields.io/github/v/release/knapewno739-lgtm/dexter-for-you?label=wersja&color=8b6cf6)](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest)
 [![Pobrania](https://img.shields.io/github/downloads/knapewno739-lgtm/dexter-for-you/total?label=pobrania&color=2b7de9)](https://github.com/knapewno739-lgtm/dexter-for-you/releases)
@@ -40,7 +40,7 @@
 
 <div align="center"><img src="docs/android.png" alt="Dexter for you na Androidzie: albumy, zdjęcia po miesiącach, funkcje na szklanych kartach i powitanie Pluton" width="100%"></div>
 
-Osobna, lekka aplikacja na telefon. Wersja **0.12.1**: ma część funkcji programu na Windows.
+Osobna, lekka aplikacja na telefon. Wersja **0.13.0**: ma część funkcji programu na Windows.
 
 | | |
 |---|---|
@@ -66,14 +66,16 @@ Osobna, lekka aplikacja na telefon. Wersja **0.12.1**: ma część funkcji progr
 | 🔒 **Prywatność** | blokada aplikacji palcem lub PIN-em, ukryty album z hasłem |
 | 📲 **Widżet i kody QR** | widżety na ekran główny (także ze zdjęciem, pogodą i listą zakupów), tworzenie kodów QR |
 | 🎨 **Wygląd** | nowy układ zdjęć i animacje, animowana nazwa u góry; ciemny, jasny, świąteczny i z kolorów tapety (Android 12+) |
-| 🪐 **Silnik Pluton** | szkło w stylu iOS, rozmywający dolny pasek (Android 12+) z soczewką przesuwaną palcem, szklane ramki zdjęć i animowane powitanie z Plutonem |
+| 🪐 **Silnik Pluton** | szkło w stylu iOS, rozmywający dolny pasek (Android 12+) z soczewką przesuwaną palcem, szklane ramki zdjęć, ekran ładowania i animowane powitanie z Plutonem |
+| 💬 **Auto-odpowiedzi** | Twoje reguły (nagłówek lub treść) i telefon sam odpisuje na powiadomienia z Messengera, Wiadomości Google, Discorda i Telegrama; domyślnie wyłączone |
+| 🛍 **Sklep** | na razie pusty |
 | 👤 **Profil i dane** | status, odznaki świąt, szkic konta Google, kopia danych |
 
-**Instalacja:** pobierz [`DexterForYou-0.12.1.apk`](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.12.1/DexterForYou-0.12.1.apk) na telefon, otwórz plik i pozwól na instalację z tego źródła. Potrzebny Android 8 lub nowszy. 
+**Instalacja:** pobierz [`DexterForYou-0.13.0.apk`](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.13.0/DexterForYou-0.13.0.apk) na telefon, otwórz plik i pozwól na instalację z tego źródła. Potrzebny Android 8 lub nowszy. 
 
 **Aktualizacje:** w aplikacji wejdź w **Więcej → Sprawdź aktualizacje → Zainstaluj**. Aplikacja sama pobierze nową wersję, a Android zapyta o zgodę (za pierwszym razem także o zezwolenie na instalowanie z tej aplikacji).
 
-**Prywatność:** aplikacja nie nadpisuje Twoich zdjęć i muzyki (edycja zapisuje kopię) i sama niczego nie usuwa: Porządki i Duplikaty przenoszą wybrane pliki do kosza tylko po potwierdzeniu w telefonie. Poza pogodą (opisaną niżej) z internetu i sieci korzysta tylko na Twoje polecenie: Pomocnik i czat Dexter IA, przeglądarka, bot Discord, sprawdzanie i pobieranie aktualizacji, szukanie urządzeń i przesyłanie na komputer i z komputera (w domowym Wi-Fi, bez szyfrowania), znajomi w Wi-Fi (szyfrowane, tylko przy otwartym ekranie) szukanie tekstu piosenki na lrclib.net oraz test prędkości internetu (pobiera około 10 MB z speed.cloudflare.com). Pogoda i jakość powietrza pochodzą z [Open-Meteo.com](https://open-meteo.com): po wybraniu miejsca aplikacja wysyła tam przybliżone położenie (około 1 km) lub nazwę miasta i odświeża pogodę po otwarciu zakładki (nie częściej niż co pół godziny). Jeśli dodasz widżet pogody lub włączysz poranne powiadomienie, pogoda pobiera się także sama w tle. Zgoda na przybliżoną lokalizację jest potrzebna tylko do przycisku „Użyj lokalizacji telefonu”; miasto można też wpisać ręcznie, a nazwę miejsca z położenia ustala usługa geokodowania telefonu. Mikrofon służy tylko miernikowi hałasu: dźwięk nie jest nagrywany ani wysyłany.
+**Prywatność:** aplikacja nie nadpisuje Twoich zdjęć i muzyki (edycja zapisuje kopię) i sama niczego nie usuwa: Porządki i Duplikaty przenoszą wybrane pliki do kosza tylko po potwierdzeniu w telefonie. Poza pogodą (opisaną niżej) z internetu i sieci korzysta tylko na Twoje polecenie: Pomocnik i czat Dexter IA, przeglądarka, bot Discord, sprawdzanie i pobieranie aktualizacji, szukanie urządzeń i przesyłanie na komputer i z komputera (w domowym Wi-Fi, bez szyfrowania), znajomi w Wi-Fi (szyfrowane, tylko przy otwartym ekranie) szukanie tekstu piosenki na lrclib.net oraz test prędkości internetu (pobiera około 10 MB z speed.cloudflare.com). Pogoda i jakość powietrza pochodzą z [Open-Meteo.com](https://open-meteo.com): po wybraniu miejsca aplikacja wysyła tam przybliżone położenie (około 1 km) lub nazwę miasta i odświeża pogodę po otwarciu zakładki (nie częściej niż co pół godziny). Jeśli dodasz widżet pogody lub włączysz poranne powiadomienie, pogoda pobiera się także sama w tle. Zgoda na przybliżoną lokalizację jest potrzebna tylko do przycisku „Użyj lokalizacji telefonu”; miasto można też wpisać ręcznie, a nazwę miejsca z położenia ustala usługa geokodowania telefonu. Auto-odpowiedzi działają tylko po nadaniu w telefonie dostępu do powiadomień i włączeniu ich w aplikacji: telefon wysyła wtedy w Twoim imieniu odpowiedzi z Twoich reguł przez aplikację, z której przyszło powiadomienie (nie częściej niż raz na 10 minut w rozmowie, najwyżej 50 dziennie). Treść wiadomości jest sprawdzana na telefonie, nie jest zapisywana ani wysyłana dalej. Mikrofon służy tylko miernikowi hałasu: dźwięk nie jest nagrywany ani wysyłany.
 
 ## 📦 Instalacja na Windows
 
@@ -119,4 +121,4 @@ A photo album, music player and tools app for Windows 10 and 11, in Polish, Engl
 
 **[Download for Windows](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe)**, run it and follow the short setup. The program is not code-signed, so Windows SmartScreen may warn you. It tells you when there is a newer version; you download and install it yourself in **Settings → Updates**.
 
-**Android (8+):** a companion app with an iOS-style glass bar, a duplicate finder, opt-in notifications, a home screen showing the weather, air quality and phone information, tools (torch, compass, level, noise meter, speed test), a document scanner, photo clean-up, notes and a shopping list, photo albums and editing, a music player with an equalizer and a home screen widget, photo films (MP4), backup of new photos to a computer, reminders, a savings calendar, game codes and missions, a browser, memories, collages, a photo widget, lyrics, sharing photos with friends on the same Wi-Fi, file transfer to and from a computer, a Discord bot helper and Claude-based chat. [Download the APK](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.12.1/DexterForYou-0.12.1.apk). Its interface is in Polish only.
+**Android (8+):** a companion app with an iOS-style glass bar, a duplicate finder, opt-in notifications, opt-in rule-based auto-replies to message notifications, a loading screen, a home screen showing the weather, air quality and phone information, tools (torch, compass, level, noise meter, speed test), a document scanner, photo clean-up, notes and a shopping list, photo albums and editing, a music player with an equalizer and a home screen widget, photo films (MP4), backup of new photos to a computer, reminders, a savings calendar, game codes and missions, a browser, memories, collages, a photo widget, lyrics, sharing photos with friends on the same Wi-Fi, file transfer to and from a computer, a Discord bot helper and Claude-based chat. [Download the APK](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.13.0/DexterForYou-0.13.0.apk). Its interface is in Polish only.
