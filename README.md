@@ -5,13 +5,15 @@
 <h3>Album zdjęć, muzyka i zestaw narzędzi w jednym programie</h3>
 
 <a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-dla%20Windows-8b6cf6?style=for-the-badge&logo=windows11&logoColor=white" alt="Pobierz dla Windows" height="46"></a>
+<a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.2.0/DexterForYou-0.2.0.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-na%20Androida-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Pobierz na Androida" height="46"></a>
 
 [![Najnowsza wersja](https://img.shields.io/github/v/release/knapewno739-lgtm/dexter-for-you?label=wersja&color=8b6cf6)](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest)
 [![Pobrania](https://img.shields.io/github/downloads/knapewno739-lgtm/dexter-for-you/total?label=pobrania&color=2b7de9)](https://github.com/knapewno739-lgtm/dexter-for-you/releases)
 ![Windows 10 i 11](https://img.shields.io/badge/Windows-10%20%7C%2011-2b7de9)
+![Android 8+](https://img.shields.io/badge/Android-8%2B-3ddc84)
 ![Języki](https://img.shields.io/badge/j%C4%99zyki-PL%20%7C%20EN%20%7C%20DE%20%7C%20UK-44aa77)
 
-**[Funkcje](#-co-potrafi)** &nbsp;•&nbsp; **[Instalacja](#-instalacja)** &nbsp;•&nbsp; **[Aktualizacje](#-aktualizacje)** &nbsp;•&nbsp; **[Pytania](#-częste-pytania)** &nbsp;•&nbsp; **[English](#-english)**
+**[Funkcje](#-co-potrafi)** &nbsp;•&nbsp; **[Android](#-na-telefon-android)** &nbsp;•&nbsp; **[Instalacja](#-instalacja-na-windows)** &nbsp;•&nbsp; **[Aktualizacje](#-aktualizacje)** &nbsp;•&nbsp; **[Pytania](#-częste-pytania)** &nbsp;•&nbsp; **[English](#-english)**
 
 <br>
 
@@ -34,7 +36,23 @@
 </tr>
 </table>
 
-## 📦 Instalacja
+## 📱 Na telefon (Android)
+
+<div align="center"><img src="docs/android.png" alt="Dexter for you na Androidzie: albumy, zdjęcie, przypomnienia i pomocnik wiadomości" width="100%"></div>
+
+Osobna, lekka aplikacja na telefon. Wersja **0.2.0**, pierwsze wydanie: ma część funkcji programu na Windows.
+
+| | |
+|---|---|
+| 🖼 **Galeria** | albumy z telefonu, pełny ekran, powiększanie, ulubione, udostępnianie |
+| ⏰ **Przypomnienia** | raz, codziennie, co tydzień lub co miesiąc, z powiadomieniem |
+| 💬 **Pomocnik wiadomości** | gotowe odpowiedzi od razu; pisanie i tłumaczenie przez Claude na Twój klucz API (płatne) |
+
+**Instalacja:** pobierz [`DexterForYou-0.2.0.apk`](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.2.0/DexterForYou-0.2.0.apk) na telefon, otwórz plik i pozwól na instalację z tego źródła. Potrzebny Android 8 lub nowszy. Nowe wersje pobiera się stąd ręcznie.
+
+**Prywatność:** aplikacja czyta zdjęcia tylko po to, by je pokazać; niczego nie usuwa. Internetu używa wyłącznie po dotknięciu „Przygotuj” w Pomocniku.
+
+## 📦 Instalacja na Windows
 
 | Krok | |
 |:---:|---|
@@ -77,3 +95,5 @@ Plik jest sprawdzany sumą kontrolną przed instalacją, a poprzednia wersja zos
 A photo album, music player and tools app for Windows 10 and 11, in Polish, English, German and Ukrainian.
 
 **[Download for Windows](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe)**, run it and follow the short setup. The program is not code-signed, so Windows SmartScreen may warn you. It tells you when there is a newer version; you download and install it yourself in **Settings → Updates**.
+
+**Android (8+):** a small companion app with photo albums, reminders and a message helper. [Download the APK](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.2.0/DexterForYou-0.2.0.apk). Its interface is in Polish only.
