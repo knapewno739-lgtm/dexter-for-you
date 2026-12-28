@@ -5,7 +5,7 @@
 <h3>Album zdjęć, muzyka i zestaw narzędzi – na komputer i telefon</h3>
 
 <a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-dla%20Windows-8b6cf6?style=for-the-badge&logo=windows11&logoColor=white" alt="Pobierz dla Windows" height="46"></a>
-<a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.35.1/DexterForYou-0.35.1.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-na%20Androida-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Pobierz na Androida" height="46"></a>
+<a href="https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.36.0/DexterForYou-0.36.0.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20POBIERZ-na%20Androida-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Pobierz na Androida" height="46"></a>
 
 <a href="https://discord.gg/BJQ62SrsGe"><img src="docs/przycisk-discord.svg" alt="Serwer Discord aplikacji" height="38"></a>
 <a href="https://www.tiktok.com/@d3xter_v"><img src="docs/przycisk-tiktok.svg" alt="TikTok @d3xter_v" height="38"></a>
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="center" valign="top"><h3>🌐 Przeglądarka</h3>Wbudowana, z własną stroną startową.</td>
-<td align="center" valign="top"><h3>🤖 Discord</h3>Przygotowanie serwera i wiadomości wysyłane Twoim botem. Od 7.15.0 także kanały, role, członkowie i profil bota.</td>
+<td align="center" valign="top"><h3>🤖 Discord</h3>Przygotowanie serwera i wiadomości wysyłane Twoim botem. Od 7.15.0 także kanały, role, członkowie i profil bota. Od 7.16.0 zgłoszenia, ostrzeżenia, wiadomości z ramką i nowe filmy z YouTube (program pyta youtube.com o wskazany kanał).</td>
 <td align="center" valign="top"><h3>🎄 Święta</h3>Zimowy wygląd i odliczanie.</td>
 </tr>
 </table>
@@ -45,7 +45,7 @@
 
 <br>
 
-Osobna, lekka aplikacja na telefon. Wersja **0.35.1**: ma część funkcji programu na Windows. Kliknij dział, aby go rozwinąć.
+Osobna, lekka aplikacja na telefon. Wersja **0.36.0**: ma część funkcji programu na Windows. Kliknij dział, aby go rozwinąć.
 
 <details open>
 <summary><b>📸 Zdjęcia i filmy</b></summary>
@@ -71,7 +71,7 @@ Osobna, lekka aplikacja na telefon. Wersja **0.35.1**: ma część funkcji progr
 | 🎧 **Studio dźwięku** | dzwonek z utworu (MP3/AAC), statystyki słuchania, przejścia i tempo, budzik z muzyką, metronom, stroik |
 | 🎮 **Kody do gier** | Xbox, PlayStation i PC, z wyszukiwaniem |
 | 🏆 **Misje i mapy** | misje do odhaczania na 100% i własne znaczniki na obrazie mapy |
-| 🧭 **Mapa i nawigacja** | od 7.13.0: mapa 3D z budynkami, wyszukiwanie, trasy i prowadzenie z głosem, ograniczenia prędkości i fotoradary; korzysta z darmowych serwerów OpenStreetMap, które dostają oglądany obszar, położenie i cel. Od 7.15.0 także przystanki, zapisane miejsca, paliwo i parkingi, zapis trasy do GPX i pogoda z [Open-Meteo.com](https://open-meteo.com), które dostaje przybliżone położenie celu i punktów trasy |
+| 🧭 **Mapa i nawigacja** | od 7.13.0: mapa 3D z budynkami, wyszukiwanie, trasy i prowadzenie z głosem, ograniczenia prędkości i fotoradary; korzysta z darmowych serwerów OpenStreetMap, które dostają oglądany obszar, położenie i cel. Od 7.15.0 także przystanki, zapisane miejsca, paliwo i parkingi, zapis trasy do GPX i pogoda z [Open-Meteo.com](https://open-meteo.com), które dostaje przybliżone położenie celu i punktów trasy. Od 7.16.0 profil wysokości (punkty trasy dostaje valhalla1.openstreetmap.de), trasy z GPX, ładowarki oraz wysyłanie trasy i miejsc na telefon po domowym Wi-Fi |
 | 🎲 **Zabawa** | puzzle ze zdjęć, quiz „kiedy to było?”, ulubione kody, lista gier |
 
 </details>
@@ -99,7 +99,7 @@ Osobna, lekka aplikacja na telefon. Wersja **0.35.1**: ma część funkcji progr
 
 | Funkcja | Co robi |
 |:--|:--|
-| 🧭 **Nawigacja** | własny ekran mapy (OpenStreetMap): trasa samochodem, rowerem lub pieszo, prowadzenie z głosem, przystanki, koszt paliwa, parking auta, miejsca w pobliżu, pogoda u celu, HUD na szybę, nocna mapa, alarm prędkości i dziennik przejazdów; udostępnianie miejsc; bez informacji o korkach i fotoradarach |
+| 🧭 **Nawigacja** | własny ekran mapy (OpenStreetMap): trasa samochodem, rowerem lub pieszo, prowadzenie z głosem, przystanki, koszt paliwa, parking auta, miejsca w pobliżu, pogoda u celu, HUD na szybę, nocna mapa, alarm prędkości i dziennik przejazdów; udostępnianie miejsc, trasy z plików GPX, odbieranie trasy i miejsc z komputera po domowym Wi-Fi (włączane ręcznie, z kodem, bez szyfrowania); bez informacji o korkach |
 | 🏠 **Home** | centrum silnika Saturn: pogoda dla Twojego miasta (godzinowa i na 5 dni), wschód i zachód słońca, jakość powietrza, skróty, ostatnie zdjęcia i informacje o telefonie |
 | 🧰 **Narzędzia** | latarka, kompas, poziomica, miernik hałasu i test prędkości internetu |
 | 🧮 **Przydatne** | kalkulator, przelicznik, generator haseł, linijka, lupa z latarką, czytanie na głos, losowanie, licznik, krokomierz |
@@ -176,7 +176,7 @@ aplikacja nie nadpisuje Twoich zdjęć i muzyki (edycja zapisuje kopię) i sama 
 </td>
 <td valign="top">
 
-1. Pobierz [`DexterForYou-0.35.1.apk`](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.35.1/DexterForYou-0.35.1.apk) na telefon
+1. Pobierz [`DexterForYou-0.36.0.apk`](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.36.0/DexterForYou-0.36.0.apk) na telefon
 2. Otwórz plik i pozwól na instalację z tego źródła
 3. Gotowe
 
@@ -243,6 +243,6 @@ A photo album, music player and tools app for Windows 10 and 11, in Polish, Engl
 
 **[Download for Windows](https://github.com/knapewno739-lgtm/dexter-for-you/releases/latest/download/DexterForYou-Setup.exe)**, run it and follow the short setup. The program is not code-signed, so Windows SmartScreen may warn you. It tells you when there is a newer version; you download and install it yourself in **Settings → Updates**.
 
-**Android (8+):** a companion app with an iOS-style glass bar, a duplicate finder, opt-in notifications, opt-in rule-based auto-replies to message notifications, a loading screen, an animated guided tour, a permissions overview, screen time, screenshot blocking, a home screen showing the weather, air quality and phone information, tools (torch, compass, level, noise meter, speed test), a document scanner, photo clean-up, notes and a shopping list, photo albums and editing, a music player with an equalizer and a home screen widget, photo films (MP4), backup of new photos to a computer, reminders, a savings calendar, game codes and missions, a browser, memories, collages, a photo widget, lyrics, sharing photos with friends on the same Wi-Fi, file transfer to and from a computer, a Discord bot helper Claude-based chat, search across the app, voice notes, a timer and stopwatch, a daily wallpaper, app time limits, a notification when a new version is out, a Loader that fits the effects to the phone, everyday utilities, an organizer, sound and photo workshops, small games, a notes safe with password-protected backups, layout options, and navigation on OpenStreetMap with spoken guidance (in Polish), stops, fuel cost, parked car, nearby places and a windscreen view (no traffic or speed camera data; it sends your position and destination to public OpenStreetMap servers). [Download the APK](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.35.1/DexterForYou-0.35.1.apk). Its interface is in Polish only.
+**Android (8+):** a companion app with an iOS-style glass bar, a duplicate finder, opt-in notifications, opt-in rule-based auto-replies to message notifications, a loading screen, an animated guided tour, a permissions overview, screen time, screenshot blocking, a home screen showing the weather, air quality and phone information, tools (torch, compass, level, noise meter, speed test), a document scanner, photo clean-up, notes and a shopping list, photo albums and editing, a music player with an equalizer and a home screen widget, photo films (MP4), backup of new photos to a computer, reminders, a savings calendar, game codes and missions, a browser, memories, collages, a photo widget, lyrics, sharing photos with friends on the same Wi-Fi, file transfer to and from a computer, a Discord bot helper Claude-based chat, search across the app, voice notes, a timer and stopwatch, a daily wallpaper, app time limits, a notification when a new version is out, a Loader that fits the effects to the phone, everyday utilities, an organizer, sound and photo workshops, small games, a notes safe with password-protected backups, layout options, and navigation on OpenStreetMap with spoken guidance (in Polish), stops, fuel cost, parked car, nearby places and a windscreen view (no traffic or speed camera data; it sends your position and destination to public OpenStreetMap servers). [Download the APK](https://github.com/knapewno739-lgtm/dexter-for-you/releases/download/android-v0.36.0/DexterForYou-0.36.0.apk). Its interface is in Polish only.
 
 **Community:** [Discord](https://discord.gg/BJQ62SrsGe) · [TikTok](https://www.tiktok.com/@d3xter_v)
